@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Calendar App</title>
+    <link rel="stylesheet" href="sytles.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="calendar-section">
+        <div class="header">
+          <button class="nav-btn" id="prevBtn">&lt;</button>
+          <h2 id="monthYear">Month Year</h2>
+          <button class="nav-btn" id="nextBtn">&gt;</button>
+        </div>
+        <div class="weekdays">
+          <div>Sun</div>
+          <div>Mon</div>
+          <div>Tue</div>
+          <div>Wed</div>
+          <div>Thu</div>
+          <div>Fri</div>
+          <div>Sat</div>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+
+      <div class="events-section">
+        <h2 class="selected-date-title" id="selectedDateDisplay">
+          Select a Date
+        </h2>
+        <ul class="event-list" id="eventList"></ul>
+        <button class="add-event-btn" id="addEventBtn">Add Event</button>
+      </div>
+    </div>
+
+    <div class="modal" id="eventModal">
+      <div class="modal-content">
+        <h3>Add New Event</h3>
+        <div class="input-group">
+          <label>Event Title</label>
+          <input
+            type="text"
+            id="eventTitle"
+            placeholder="Meeting, Lunch, etc."
+          />
+        </div>
+        <div class="input-group">
+          <label>Start Time</label>
+          <input type="time" id="startTime" />
+        </div>
+        <div class="input-group">
+          <label>End Time</label>
+          <input type="time" id="endTime" />
+        </div>
+        <div class="modal-buttons">
+          <button class="btn btn-cancel" id="closeModalBtn">Cancel</button>
+          <button class="btn btn-save" id="saveEventBtn">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
